@@ -6,7 +6,7 @@
 
 从询盘整理出含运费的报价单，逐笔跟进分期回款。
 
-[Website](https://trade.lumoai.work/en) · [中文官网](https://trade.lumoai.work/zh) · [Releases](https://github.com/0xfnzero/Lumo-Trade/releases) · [Telegram](https://t.me/open_fnzero) · [Discord](https://discord.gg/jgQagg72ws)
+[Website](https://trade.lumoai.work/en) · [中文官网](https://trade.lumoai.work/zh) · [Releases](https://github.com/0xfnzero/Lumo-Commerce/releases) · [Telegram](https://t.me/open_fnzero) · [Discord](https://discord.gg/jgQagg72ws)
 
 </div>
 
@@ -19,6 +19,12 @@
 - **Sales follow-up** — Export quote details and record the next action and date for each open issue so another rep can follow up.
 
 ## Desktop downloads
+
+This workflow is included in Lumo Commerce. [**Lumo Commerce · v0.1.0-beta.2 · Mac Apple Silicon · 658 MB**](https://github.com/0xfnzero/Lumo-Commerce/releases/download/v0.1.0-beta.2/Lumo-Commerce-v0.1.0-beta.2-mac-arm64.zip)
+
+Preview build, ad-hoc signed and not notarized by Apple. macOS may block installation.
+
+SHA-256 · `2f90f91873efe9c60bfb2ca8cc0cddab22354c5c1d7eae51f685a48e0b2eb31d`
 
 Check the [download section](https://trade.lumoai.work/en#download) for available builds and platform support. Only use the named installer assets in an official release. GitHub’s automatic ZIP and TAR archives contain documentation only.
 
@@ -33,6 +39,10 @@ Open the app and authorize it in the system browser at [Lumo Account](https://au
 - **跟进交接** — 导出报价明细，给待确认事项指定后续行动和日期，下一位销售能接着跟进。
 
 ## 下载与登录
+
+本功能已整合进 Lumo Commerce。[**Lumo Commerce · v0.1.0-beta.2 · Mac Apple Silicon · 658 MB**](https://github.com/0xfnzero/Lumo-Commerce/releases/download/v0.1.0-beta.2/Lumo-Commerce-v0.1.0-beta.2-mac-arm64.zip)
+
+下载后解压并拖入「应用程序」。测试包采用临时签名，未经 Apple 公证，macOS 可能阻止打开。
 
 请在[桌面下载区](https://trade.lumoai.work/zh#download)查看可用版本与系统要求。安装时请选择发布页中明确标注平台的安装包。GitHub 自动生成的 ZIP 和 TAR 归档只包含说明文档。
 
